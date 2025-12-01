@@ -3,6 +3,11 @@
 DiskMark is an interactive disk benchmarking tool inspired by CrystalDiskMark, using **fio** as the backend and enhanced with JSON parsing for reliable metrics extraction.  
 It provides sequential and random I/O tests, automatic dependency handling, performance summaries, and detailed logs — all in a friendly terminal interface.
 
+**Author:** Guilherme Campos  
+**LinkedIn:** https://www.linkedin.com/in/guilherme-campos353/
+
+To report bugs or suggest improvements, open an [issue](https://github.com/guicampos21/DiskMark/issues)
+
 ---
 
 ## 📋 How to Use
@@ -86,17 +91,25 @@ Logs include:
 - fio JSON output
 - Parsed summary (throughput, IOPS, latency)
 
-### 📝 Author
-Guilherme Campos
-LinkedIn: https://www.linkedin.com/in/guilherme-campos353/
-Report bugs or request features by opening an issue on the repository.
+
+## Some images from DiskMark
+
+<img src="screenshots/01.png" alt="Install dependencies" width="600"/>
+
+<img src="screenshots/02.png" alt="Specify the directory for testing." width="600"/>
+
+<img src="screenshots/03.png" alt="Choose the file size and test type." width="600"/>
+
+<img src="screenshots/04.png" alt="Results" width="600"/>
 
 ### 📄 License — GNU GPL v3
-This project is licensed under the GNU General Public License v3.0.
 
-Summary:
-✔ You may use, modify, and redistribute
-✔ Any derivative work must also be GPLv3
-✔ Source code must remain available
-✔ Attribution is required
-See the included LICENSE file for full terms.
+This project is licensed under the **GNU General Public License v3.0**.
+
+### What does this mean?:
+- ✅ You can use, modify, and distribute this software.
+- ✅ Any fork or derivative MUST be made available under the same license.  
+- ✅ Attribution to the original author is required.
+- ✅ Source code should remain open.
+
+See the included [LICENSE](LICENSE) file for full terms.
